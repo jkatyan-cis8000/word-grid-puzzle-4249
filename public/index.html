@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Grid Puzzle</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>Word Grid Puzzle</h1>
+            <p>Find the connections between words</p>
+        </header>
+        
+        <main id="word-grid-container">
+            <!-- Solved categories go here -->
+            <div class="solved-categories"></div>
+            
+            <!-- Word grid goes here -->
+            <div class="grid"></div>
+            
+            <!-- Feedback panel -->
+            <div class="feedback-panel">
+                <p class="message">Select 4 words that belong together</p>
+            </div>
+            
+            <!-- Controls -->
+            <div class="controls">
+                <span class="mistakes-count">Mistakes: 0/4</span>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../dist/bundle.js"></script>
+</body>
+</html>

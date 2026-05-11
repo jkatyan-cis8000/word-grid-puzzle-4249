@@ -1,0 +1,1 @@
+{"id": "10", "subject": "Implement shuffle functionality", "description": "Create shuffle.ts with word randomization functionality using Fisher-Yates algorithm", "activeForm": "Implementing shuffle functionality", "status": "completed", "blocks": [], "blockedBy": [], "owner": "team-lead", "metadata": {"module": "shuffle.ts"}}

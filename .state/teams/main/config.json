@@ -1,0 +1,54 @@
+{
+  "name": "main",
+  "description": "Word Grid Puzzle Game Development Team",
+  "createdAt": 1778522723398,
+  "leadAgentId": "team-lead@main",
+  "leadSessionId": "37211e84-4cf7-4ab7-920f-82d797cb4908",
+  "members": [
+    {
+      "agentId": "team-lead@main",
+      "name": "team-lead",
+      "agentType": "team-lead",
+      "model": "modal/coding-llm",
+      "joinedAt": 1778522723398,
+      "cwd": "/workspace/word-grid-puzzle-4249",
+      "subscriptions": []
+    },
+    {
+      "agentId": "puzzle-data@main",
+      "name": "puzzle-data",
+      "agentType": "general-purpose",
+      "model": "modal/coding-llm",
+      "prompt": "You are the puzzle-data module developer. Your task is to create a word grid puzzle game.\n\n## Project Context\nThis is a word grouping puzzle game where players group 16 words into four sets of four based on hidden categories. Each correct group is revealed with a category name and color-coded difficulty (yellow, green, blue, purple). Players have 4 mistakes allowed.\n\n## Your Task\nCreate the `src/puzzle-data.ts` file with:\n1. Word pools for different categories (at least 20+ categories with 4 words each)\n2. Category definitions with difficulty levels (yellow, green, blue, purple)\n3. Daily puzzle generation using date-based seeding\n4. Validation functions to ensure puzzles have exactly one valid solution\n\n## Key Requirements\n- Words may appear to fit multiple categories (creating distractors)\n- Must use date-based seeding so all players get same puzzle daily\n- Ensure exactly one correct solution exists per puzzle\n- Return shuffled word list for the 4x4 grid\n\n## Setup\n- Create the src directory if it doesn't exist\n- Create puzzle-data.ts with proper TypeScript types\n- The file should export: generateDailyPuzzle(), getAllCategories(), validateSolution()\n\n## Important\nDo NOT write index.html, index.ts, or any UI code. Focus only on puzzle data generation and category management.\n\nReturn your completed work summary.",
+      "planModeRequired": false,
+      "joinedAt": 1778522795058,
+      "cwd": "/workspace/word-grid-puzzle-4249",
+      "subscriptions": [],
+      "opencodeSessionId": "ses_1e7c7d3d7ffeKNHl8wfx4DLf7V"
+    },
+    {
+      "agentId": "game-engine@main",
+      "name": "game-engine",
+      "agentType": "general-purpose",
+      "model": "modal/coding-llm",
+      "prompt": "You are the game-engine module developer. Your task is to create a word grid puzzle game.\n\n## Project Context\nThis is a word grouping puzzle game where players group 16 words into four sets of four based on hidden categories. Each correct group is revealed with a category name and color-coded difficulty (yellow, green, blue, purple). Players have 4 mistakes allowed.\n\n## Your Task\nCreate the `src/game-engine.ts` file with:\n1. Game state management (selected words, mistakes, solved categories)\n2. Core game logic for word selection and guessing\n3. Validation of guesses against category definitions\n4. Win/loss condition handling\n5. State updates for correct/incorrect guesses\n\n## Key Requirements\n- Track up to 4 selected words\n- Validate guesses against the puzzle's category definitions\n- Track mistakes (max 4) and end game on 5th mistake\n- Handle word removal after correct group\n- Determine win condition (all 4 categories solved)\n\n## Setup\n- Create the src directory if it doesn't exist\n- Create game-engine.ts with proper TypeScript types\n- Import puzzle data types from puzzle-data.ts\n- The file should export: selectWord(), submitGuess(), resetSelection(), and the GameState type\n\n## Important\nDo NOT write index.html, index.ts, or any UI code. Focus only on game logic and state management.\n\nReturn your completed work summary.",
+      "planModeRequired": false,
+      "joinedAt": 1778522800808,
+      "cwd": "/workspace/word-grid-puzzle-4249",
+      "subscriptions": [],
+      "opencodeSessionId": "ses_1e7c7bd59ffe4VwXj5XYmb62ex"
+    },
+    {
+      "agentId": "ui@main",
+      "name": "ui",
+      "agentType": "general-purpose",
+      "model": "modal/coding-llm",
+      "prompt": "You are the UI module developer. Your task is to create a word grid puzzle game.\n\n## Project Context\nThis is a word grouping puzzle game where players group 16 words into four sets of four based on hidden categories. Each correct group is revealed with a category name and color-coded difficulty (yellow, green, blue, purple). Players have 4 mistakes allowed.\n\n## Your Task\nCreate the `src/ui.ts` file with:\n1. UI rendering for the 4x4 word grid\n2. Display of difficulty colors (yellow, green, blue, purple)\n3. Solved categories display\n4. Current selection highlighting\n5. Mistake counter display\n6. Feedback messages for correct/incorrect guesses\n7. Event handling for word selection, submit guess, and shuffle\n\n## Key Requirements\n- WordGrid component for the 4x4 grid of word buttons\n- CategoryDisplay component for solved categories\n- FeedbackPanel component for messages\n- Controls component with Shuffle and New Game buttons\n- Proper TypeScript types from existing files\n\n## Setup\n- Create ui.ts in the src directory\n- The file should export: renderGrid(), renderSolvedCategories(), renderFeedback(), renderControls(), and setupEventListeners()\n\n## Important\nDo NOT write index.html or index.ts. Focus only on UI rendering and event handling.\n\nReturn your completed work summary.",
+      "planModeRequired": false,
+      "joinedAt": 1778522938553,
+      "cwd": "/workspace/word-grid-puzzle-4249",
+      "subscriptions": [],
+      "opencodeSessionId": "ses_1e7c5a34affeTMTkYKY6Fd4osW"
+    }
+  ]
+}

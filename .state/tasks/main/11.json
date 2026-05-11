@@ -1,0 +1,1 @@
+{"id": "11", "subject": "Implement storage module", "description": "Create storage.ts with localStorage persistence for game state and settings", "activeForm": "Implementing storage module", "status": "completed", "blocks": [], "blockedBy": [], "owner": "team-lead", "metadata": {"module": "storage.ts"}}
